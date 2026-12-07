@@ -3,153 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171522">
-<title>하루 끝에 너의 연서는 | 웹소설</title>
+<meta name="theme-color" content="#0a0a24">
+<title>별밤서재 | 하루 끝에 너의 연서는</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f4f1;--paper:#fffdfb;--ink:#292632;--muted:#817b89;--line:#e9e3e8;--accent:#8580b8;--accent2:#d9c6dc;--shadow:0 12px 40px #33274712}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif KR","Apple SD Gothic Neo",serif;line-height:1.9}
-button{font:inherit;cursor:pointer;border:0}.topbar{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));background:#fffdf9eF;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);font-family:system-ui,sans-serif}
-.brand{font-weight:750;letter-spacing:-.04em}.brand span{color:var(--accent)}.top-actions{display:flex;gap:8px}.iconbtn{background:transparent;color:var(--ink);padding:8px 11px;border-radius:10px}.iconbtn:hover{background:#f0edf5}
-.wrap{max-width:1040px;margin:34px auto;padding:0 22px}.hero{display:grid;grid-template-columns:300px 1fr;gap:42px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
-.cover{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:14px;box-shadow:0 12px 26px #251b3b30}
-.eyebrow{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}.hero h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-.06em;margin:12px 0}.subtitle{color:var(--muted);font-size:14px}.desc{margin:24px 0;color:#514b58;font-size:15px;line-height:2}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.tag{font:12px system-ui,sans-serif;padding:6px 10px;border-radius:30px;background:#f0edf6;color:#6d668f}.primary{background:#7772a9;color:white;padding:12px 22px;border-radius:12px;font-weight:700;box-shadow:0 6px 15px #7772a933}.primary:hover{background:#625d95}.meta{display:flex;gap:18px;color:var(--muted);font:12px system-ui,sans-serif;margin-top:17px}
-.section{margin:34px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:14px}.section h2{font-size:20px;letter-spacing:-.04em;margin:0}.section small{color:var(--muted);font:12px system-ui,sans-serif}
-.chapter-list{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.chapter{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;border-bottom:1px solid var(--line);cursor:pointer}.chapter:last-child{border:0}.chapter:hover{background:#f8f6fb}.chapter strong{font-size:15px}.chapter small{display:block;color:var(--muted);font:12px system-ui,sans-serif;margin-top:3px}.locked{color:#a39eaa;font:12px system-ui,sans-serif}
-.reader{display:none;margin:30px auto 70px;max-width:760px;background:var(--paper);padding:clamp(24px,6vw,62px);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-.reader.show{display:block}.reader-top{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:34px;font:12px system-ui,sans-serif;color:var(--muted)}
-.reader h2{text-align:center;font-size:25px;letter-spacing:-.05em;line-height:1.5;margin:0 0 8px}.reader .chapter-sub{text-align:center;color:var(--muted);font:12px system-ui,sans-serif;margin-bottom:42px}
-.story{font-size:17px;line-height:2.25;letter-spacing:-.02em;white-space:pre-line}.story p{margin:0 0 1.2em}.story .scene{height:12px}.story .quote{color:#7772a9}.reader-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:46px;padding-top:22px;border-top:1px solid var(--line);font:13px system-ui,sans-serif}
-.settings{display:flex;gap:6px;align-items:center}.settings button,.navbtn{background:#f0edf5;color:#514c6c;border-radius:9px;padding:8px 12px}.navbtn:disabled{opacity:.35;cursor:not-allowed}
-footer{text-align:center;color:#a29ca8;font:11px system-ui,sans-serif;padding:28px}
-body.dark{--bg:#171620;--paper:#211f2b;--ink:#eeeaf3;--muted:#aaa2b5;--line:#393544;--shadow:0 12px 40px #0003}
-body.dark .desc{color:#c9c2d0}body.dark .chapter:hover{background:#292635}body.dark .tag,body.dark .settings button,body.dark .navbtn{background:#343044;color:#d8d1ee}body.dark .topbar{background:#211f2beF}
-@media(max-width:700px){.wrap{margin:18px auto;padding:0 14px}.hero{grid-template-columns:112px 1fr;gap:17px;padding:15px}.hero h1{font-size:23px}.desc{font-size:13px;margin:12px 0}.meta{gap:9px;flex-wrap:wrap}.cover{border-radius:9px}.topbar{padding:0 14px}.reader{margin:16px 10px 50px;padding:25px 21px}.story{font-size:16px}.chapter{padding:15px}}
+:root{--bg:#0a0a24;--bg2:#1b1748;--paper:#14133ad9;--ink:#e9e6ff;--muted:#a09bcb;--line:#2e2b66;--ac:#a99bff;--gold:#ffd98a;--soft:#25225a;--sh:0 12px 40px #0006;--f:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body.light{--bg:#eeebff;--bg2:#e0daff;--paper:#fffffff2;--ink:#25214d;--muted:#6f6a9c;--line:#d8d2f4;--ac:#6556d8;--gold:#b88400;--soft:#ece8ff;--sh:0 12px 40px #4a3b9a1f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--bg),var(--bg2)) fixed;color:var(--ink);font-family:var(--f);line-height:1.9}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 80px,#fff,transparent),radial-gradient(1.5px 1.5px at 160px 40px,#ffe9b0,transparent),radial-gradient(1px 1px at 60px 140px,#fff,transparent),radial-gradient(1px 1px at 130px 120px,#cfc8ff,transparent);background-size:200px 180px;animation:tw 5s ease-in-out infinite alternate}
+body.light::before{display:none}
+@keyframes tw{to{opacity:.2}}@media(prefers-reduced-motion:reduce){body::before{animation:none}}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0}
+.top{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100% - 1040px)/2 + 22px));background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{font-weight:700;font-size:18px;cursor:pointer}.brand b{color:var(--gold)}.brand small{margin-left:8px;font-size:10px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.nav{display:flex;gap:2px}.ib{background:transparent;padding:8px 11px;border-radius:10px;font-size:14px}.ib:hover{background:var(--soft)}
+main{position:relative;z-index:1;max-width:1040px;margin:30px auto 20px;padding:0 22px}
+.hero{display:grid;grid-template-columns:290px 1fr;gap:38px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--sh)}
+.cover{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:14px;box-shadow:0 12px 30px #0006}
+.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}.hero h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-.05em;margin:10px 0}.sub{color:var(--muted);font-size:14px}.desc{margin:20px 0;color:var(--muted);font-size:15px;line-height:2}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.tag{font-size:12px;padding:5px 11px;border-radius:30px;background:var(--soft);color:var(--ac)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0}.primary{background:linear-gradient(135deg,#7a6cf0,#5a49c9);color:#fff;padding:11px 20px;border-radius:12px;font-weight:700;box-shadow:0 6px 16px #5a49c955}.ghost{background:transparent;border:1px solid var(--line);padding:10px 18px;border-radius:12px;color:var(--ink)}
+.meta{display:flex;gap:16px;color:var(--muted);font-size:12px;margin-top:14px;flex-wrap:wrap}
+.section,.box{margin:30px 0}.box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--sh)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:14px}.sh h2,.box h2,.box h3{margin:0;font-size:20px}.sh small{color:var(--muted);font-size:12px}
+.list{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.box .list{margin-top:16px}
+.ch{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line)}.ch:last-child{border:0}.ch[data-go]{cursor:pointer}.ch[data-go]:hover{background:var(--soft)}.ch strong{font-size:15px}.ch small{display:block;color:var(--muted);font-size:12px}.ch>span{color:var(--ac);font-size:12px;white-space:nowrap}
+.empty,.note{color:var(--muted);font-size:13px;padding:16px 20px;margin:0}.note{padding:6px 0 12px}
+.reader{max-width:760px;margin:0 auto;background:var(--paper);padding:clamp(22px,6vw,58px);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh)}
+.rtop,.rbot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted)}.rtop{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px}.rbot{border-top:1px solid var(--line);padding-top:20px;margin-top:44px}
+.reader h2{text-align:center;font-size:25px;letter-spacing:-.04em;line-height:1.5;margin:0 0 6px}.csub{text-align:center;color:var(--muted);font-size:12px;margin-bottom:40px}
+.story{font-size:17px;line-height:2.25;letter-spacing:-.02em;white-space:pre-line}.story p{margin:0 0 1.2em}.story .quote{color:var(--ac)}
+.navb{background:var(--soft);padding:8px 14px;border-radius:9px}.navb:disabled{opacity:.35;cursor:not-allowed}
+.cm{max-width:760px;margin:22px auto 0}.cm h3{font-size:17px;margin:0 0 12px}.cform{display:grid;gap:8px;margin-bottom:16px}
+input,textarea{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}textarea{min-height:84px;resize:vertical;line-height:1.7}.cform .primary{justify-self:end}
+.c{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}.c b{font-size:14px}.c small{color:var(--muted);margin-left:8px;font-size:11px}.c p{margin:4px 0 0;font-size:14px;line-height:1.8;white-space:pre-line}.x{float:right;background:none;color:var(--muted);font-size:12px}
+.gate{max-width:380px;margin:60px auto;display:grid;gap:12px;text-align:center}.err{color:#ff9a9a;font-size:13px;margin:0;min-height:1em}
+.ed{display:grid;gap:8px;margin:14px 0;padding:16px;border:1px dashed var(--ac);border-radius:14px}.ed small{color:var(--muted);font-size:12px}
+.mini{display:flex;gap:4px}.mini button{background:var(--soft);padding:6px 10px;border-radius:8px;font-size:12px}
+footer{position:relative;z-index:1;text-align:center;color:var(--muted);font-size:11px;padding:26px}
+@media(max-width:700px){main{margin-top:16px;padding:0 12px}.hero{grid-template-columns:112px 1fr;gap:16px;padding:15px}.hero h1{font-size:23px}.desc{font-size:13px;margin:10px 0}.cover{border-radius:9px}.brand small{display:none}.top{padding:0 12px}.story{font-size:16px}.ch{padding:14px}.box{padding:16px}}
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand">달빛 서재 <span>✦</span></div>
-  <div class="top-actions">
-    <button class="iconbtn" id="homeBtn" aria-label="작품 홈">작품 홈</button>
-    <button class="iconbtn" id="themeBtn" aria-label="화면 테마 전환">☾</button>
-  </div>
+<header class="top">
+  <div class="brand" data-go="">별밤서재 <b>✦</b><small>Byeolbam Seojae</small></div>
+  <nav class="nav"><button class="ib" data-go="">홈</button><button class="ib" data-go="mark">책갈피</button><button class="ib" data-go="author">작가</button><button class="ib" id="themeBtn" aria-label="화면 테마 전환">☀</button></nav>
 </header>
-<main class="wrap" id="home">
-  <section class="hero">
-    <img class="cover" src="a_detailed_anime_manga_illustration_cover_scene_a.png" alt="하루 끝에 너의 연서는 웹소설 표지">
-    <div>
-      <div class="eyebrow">Original Web Novel</div>
-      <h1>하루 끝에<br>너의 연서는</h1>
-      <div class="subtitle">하루의 끝에 도착한, 너에게 보내는 편지.</div>
-      <p class="desc">가족을 잃은 소녀 하루. 낯선 몸에서 눈을 뜬 그녀는 자신이 누구인지조차 기억하지 못한다. 목소리로 닿지 않는다면, 글씨로 마음을 전하면 될까. 서로 다른 두 사람을 이어 주는 작은 노트에서 이야기가 시작된다.</p>
-      <div class="tags"><span class="tag">학원 오컬트</span><span class="tag">로맨스 판타지</span><span class="tag">청춘</span><span class="tag">이별과 구원</span></div>
-      <button class="primary" id="startBtn">첫 화 읽기 →</button>
-      <div class="meta"><span>전체 2화 공개</span><span>프롤로그 포함</span><span>작가의 서재</span></div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="section-head"><h2>회차 목록</h2><small>위에서부터 차례로 읽어보세요</small></div>
-    <div class="chapter-list">
-      <div class="chapter" data-ch="0"><div><strong>프롤로그</strong><small>별이 가득한 밤, 마지막 약속</small></div><span>읽기 →</span></div>
-      <div class="chapter" data-ch="1"><div><strong>1화. 하루 후의 너에게</strong><small>낯선 몸, 낯선 이름. 그리고 첫 번째 편지.</small></div><span>읽기 →</span></div>
-    </div>
-  </section>
-</main>
-<article class="reader" id="reader" aria-live="polite">
-  <div class="reader-top"><button class="iconbtn" id="backBtn">← 목록으로</button><div class="settings"><button id="smaller">가−</button><button id="bigger">가＋</button></div></div>
-  <h2 id="readerTitle"></h2><div class="chapter-sub" id="readerSub"></div>
-  <div class="story" id="storyText"></div>
-  <div class="reader-bottom"><button class="navbtn" id="prevBtn">이전 화</button><span id="pageIndicator"></span><button class="navbtn" id="nextBtn">다음 화</button></div>
-</article>
-<footer>© 달빛 서재 · 「하루 끝에 너의 연서는」</footer>
+<main id="app"></main>
+<footer>© 별밤서재 Byeolbam Seojae · 《하루 끝에 너의 연서는》</footer>
+<script type="application/json" id="seed">{"chapters": [{"id": "c1", "title": "프롤로그", "sub": "별이 가득한 밤, 마지막 약속", "body": "밤하늘에는 별이 가득했다. 우리 셋은 나란히 걷고 있었다. 엄마의 가방 밖으로, 내일부터 출근할 새 직장의 안내문이 삐죽 나와 있었다.\n\n“……오늘, 진짜 맛있었어.”\n\n내 목소리는 작아서 밤공기에 묻힐 뻔했다.\n\n“그치그치? 이 언니만 믿으라고 했잖아~”\n\n언니가 어깨를 으쓱하며 가슴을 폈다.\n\n“우리 큰딸 덕에 호강했네. 맛있는 것도 다 먹고.”\n\n엄마가 웃으며 언니의 머리를 쓰다듬었다.\n\n“다음엔 엄마가 아는 집으로 가자. 약속.”\n\n엄마가 새끼손가락을 내밀었다.\n\n“꼭 우리 가족 다 같이! 약속!”\n\n언니가 먼저 손가락을 걸었다. 나는 말없이 그 위에 내 손가락을 겹쳤다. 두 사람이 웃는 걸 보니 내 입가도 저절로 올라갔다.\n\n이 순간이 끝나지 않았으면 좋겠다. 엄마도, 언니도, 앞으로는 쭉 이렇게 웃을 수 있었으면.\n\n나는 엄마의 손을 조금 더 꼭 잡았다. 엄마의 손은 따뜻했고, 거칠었다. 굳은살이 박인 손바닥을 엄지로 가만히 쓸어 보았다. 이제는 이 손도 쉴 수 있겠구나, 생각하니 가슴 한쪽이 놓였다.\n\n하늘에는 별들이 총총했다.\n\n“별들도 우리 새 출발을 응원해 주나 봐!”\n\n언니의 말에 엄마가 고개를 들었다.\n\n“그러게~ 참 곱다.”\n\n우리는 서로의 손을 꼭 잡은 채 걸었다. 이제 우리 가족, 행복하게 살 수 있을 거……\n\n> 끼익—\n쾅\n\n“……엄…마……”\n\n뜨거웠다. 몸에 힘이 들어가지 않았다. 무슨 일이 일어난 건지 알 수 없었다. 머리가 타는 듯이 뜨거웠다.\n\n어디선가 남자의 낮은 목소리가 들렸다.\n\n“아, 씨…… 뭐해! 빨리 가 빨리!!”\n\n쿵— 부웅—\n\n불빛이 점점 멀어져 갔다. 트럭이었다. 도망치고 있었다.\n\n길 위에 엄마와 언니가 쓰러져 있었다.\n\n“엄마…… 언니…… 일어나 봐……”\n\n불러도 대답이 없었다.\n\n신고해야 해…… 근데… 몸이……!\n\n손가락 하나 움직이지 않았다. 희미하게 보이던 시야마저 붉게 물들어 갔다.\n\n머리가 너무 뜨거워…… 무서워……\n\n하늘에는 별들이 여전히 총총했다. 그 사이로, 내 시야와 똑같이 붉게 물든 달만이 우리를 내려다보고 있었다.\n\n“엄…… 마……”"}, {"id": "c2", "title": "1화. 하루 후의 너에게", "sub": "낯선 몸에서 시작된 첫 번째 편지", "body": "밝았다. 눈꺼풀 너머로 햇빛이 스며들었다.\n\n천천히 눈을 떴다. 낯선 천장이었다. 노랗게 얼룩진 벽지, 창가에 걸린 하늘색 커튼.\n\n‘……여긴 어디지.’\n\n일어나 앉으려는데 몸이 이상했다. 팔다리가 한 박자씩 늦게 따라왔다. 내 것인데 내 것이 아닌 것처럼.\n\n발을 바닥에 내딛자 발바닥이 욱신거렸다.\n\n‘왜 아프지……’\n\n그때 머리 한쪽이 화끈하게 달아올랐다. 불에 덴 것처럼, 아주 잠깐.\n\n‘……뭐지.’\n\n손으로 머리를 짚어 보았다. 아무 상처도 없었다. 뜨거움은 숨 한 번 쉬는 사이에 사라졌고, 이유 모를 불안만 남았다.\n\n방 한쪽에 작은 거울이 있었다. 다가가 들여다보았다. 거울 속에는 모르는 여자아이가 서 있었다. 풀리다 만 포니테일에 하늘색 머리끈, 눈 밑에 옅게 내려앉은 그늘. 귓불에서는 별 모양 귀걸이가 반짝였다.\n\n손을 뺨에 대 보았다. 거울 속 아이도 같은 손을 뺨에 댔다.\n\n“……누구야.”\n\n목소리마저 낯설었다. 내 목소리가 아닌 것 같았다.\n\n나는 누구지. 떠올려 보려 했지만 머릿속에 남은 건 이름 하나뿐이었다.\n\n“……하루.”\n\n소리 내어 불러 보았다. 그것만은 분명했다. 내 이름은 하루. 그 외에는 아무것도 없었다. 어디서 살았는지도, 누구와 함께 있었는지도.\n\n‘엄마……’\n\n왜 그 단어가 떠올랐는지 모르겠다. 입 밖에 내자 가슴 한복판이 먹먹해졌다. 이유는 알 수 없었다.\n\n방 안을 천천히 둘러보았다. 벽에는 교복이 걸려 있었다. 책상 위에는 교과서와 필통, 그리고 남색 표지에 초승달이 그려진 노트가 놓여 있었다. 현관에는 신발이 한 켤레뿐이었다. 냉장고에는 노란 포스트잇이 붙어 있었다.\n\n〈일요일엔 늦잠!〉\n\n창밖으로는 논이 펼쳐진 조용한 마을이 보였다. 일요일 아침이라 지나다니는 사람도 없었다.\n\n그때 멀리서 낮고 묵직한 엔진 소리가 들려왔다. 트럭이 마을 길을 지나가는 소리였다. 온몸이 얼어붙었다. 심장이 목구멍까지 뛰어올랐고, 창틀을 잡은 손가락 끝이 하얗게 질렸다.\n\n소리가 멀어지고 나서야 숨을 내쉴 수 있었다.\n\n‘……왜 이러지. 그냥 차 소리였는데.’\n\n이유는 알 수 없었다. 내 안 어딘가가 먼저 기억하고 있는 것만 같았다.\n\n배가 고팠다. 몸이 먼저 알려 주었다. 냉장고를 열고 한참 서 있다가 우유를 꺼냈다. 한 모금 마시고 창가에 앉았다.\n\n발바닥의 통증. 낯선 얼굴과 낯선 목소리.\n\n‘이건…… 내 몸이 아니야.’\n\n소리 내어 말하자 이상하게 모든 것이 맞아떨어졌다.\n\n‘그럼 이 몸의 주인은?’\n\n순간 가슴이 철렁했다. 이 몸의 주인은 지금 어디에 있을까. 나는 영문도 모른 채 눈을 떴을 뿐인데, 이 사람은 얼마나 놀라고 있을까.\n\n왜 이런 일이 생긴 걸까. 꿈인 걸까. 아니면 내가…… 어떻게 된 걸까.\n\n떠올려 보려 했지만, 이름 말고는 아무것도 남아 있지 않았다. 이유를 짐작할 만한 단서는 어디에도 없었다.\n\n이유가 무엇이든, 지금 내가 이 사람의 몸 안에 있다는 건 변하지 않았다.\n\n‘폐를 끼치고 있는 거야……’\n\n혹시나 해서, 말을 걸어 보기로 했다. 이 몸의 주인에게.\n\n“……저기….”\n\n목소리가 방 안에 가늘게 흩어졌다.\n\n“제 말이 들리나요? 저기요?”\n\n대답은 없었다. 한참을 기다렸다. 시계 초침 소리와 창밖의 새소리뿐이었다. 거울 속 얼굴이 입술을 달싹일 뿐, 그 안에서는 아무도 대꾸하지 않았다.\n\n‘지금은…… 없는 걸까. 아니면, 들을 수가 없는 걸까.’\n\n어느 쪽이든 목소리로는 닿지 않았다. 말은 입 밖으로 나오는 순간 사라진다. 흔적도 남기지 않고.\n\n책상 위에서 휴대폰이 눈에 띄었다. 집어 들어 화면을 켜 보았다. 잠금 화면이 잠깐 내 얼굴을 훑더니, 찰칵, 하고 풀렸다. 이 얼굴이 열쇠였다.\n\n홈 화면에는 앱이 몇 개뿐이었다. 그중 〈일기〉라고 적힌 앱을 눌렀다. 이 몸의 주인이 누구인지, 조금이라도 알고 싶었다.\n\n가장 위에 어제 날짜의 글이 있었다.\n\n〈토요일. 달리기 5km. 발바닥 아픔ㅠ 오늘 루다 만났는데 머리 쓰다듬어 줬다ㅎㅎ 좋았다. 어젯밤에 기억이 끊겼다. 눈 떴더니 아침이었음. 나 요즘 왜 이러지? 일요일엔 아무것도 안 할 거야!〉\n\n‘기억이…… 끊겼다고?’\n\n숨을 삼켰다. 주인도 이상함을 느끼고 있었다. 어쩌면, 어쩌면 나 때문인 걸까……?\n\n화면을 한참 내려다보았다. 여기에 내 글을 남길 수도 있었다. 하지만 화면에 찍힌 글자는 누가 쳐도 똑같다. 이 사람은 자기가 써 놓고 잊어버린 거라고 생각할지도 모른다.\n\n소리처럼 사라지지 않으면서, 내가 쓴 것이라고 분명히 알아볼 수 있는 것. 그런 게 있을까.\n\n책상 위의 노트가 눈에 들어왔다. 노트를 펼쳤다. 앞쪽 몇 장은 수업 필기로 빼곡했다. 둥글둥글한 글씨였다. 그 뒤로는 하얀 빈 종이뿐이었다.\n\n‘내 글씨가 이 둥근 글씨와 다르다면…… 알아볼 거야. 다른 사람이 쓴 글이라는 걸.’\n\n새 페이지를 펼쳤다. 펜을 쥔 손이 떨렸다.\n\n> 〈안녕하세요. 저는 하루라고 해요. 제가 왜 이 몸에 있는지는 저도 몰라요. 놀라게 해서, 그리고 마음대로 몸을 써서 정말 미안해요. 혹시 이 글을 읽는다면…… 답장해 줄 수 있나요?〉\n\n내가 쓴 글씨는 가늘고 작았다. 위에 적힌 둥근 글씨와는 전혀 달랐다. 마치 서로 다른 두 사람의 글씨처럼.\n\n그게 맞았다. 우리는 서로 다른 두 사람이었다.\n\n펜을 내려놓자 갑자기 졸음이 쏟아졌다.\n\n안 돼. 아직……\n\n눈꺼풀이 무거워졌다. 손끝에서 펜이 굴러떨어졌다. 창밖의 노을이 붉었다. 어쩐지 그 색이 낯설지 않았다.\n\n마지막으로 본 건 노트 위에 번진 내 글씨였다."}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
-const chapters = [
-{title:"프롤로그",sub:"별이 가득한 밤, 마지막 약속",html:`<p>밤하늘에는 별이 가득했다. 우리 셋은 나란히 걷고 있었다. 엄마의 가방 밖으로, 내일부터 출근할 새 직장의 안내문이 삐죽 나와 있었다.</p>
-<p>“……오늘, 진짜 맛있었어.”</p><p>내 목소리는 작아서 밤공기에 묻힐 뻔했다.</p>
-<p>“그치그치? 이 언니만 믿으라고 했잖아~”</p><p>언니가 어깨를 으쓱하며 가슴을 폈다.</p>
-<p>“우리 큰딸 덕에 호강했네. 맛있는 것도 다 먹고.”</p><p>엄마가 웃으며 언니의 머리를 쓰다듬었다.</p>
-<p>“다음엔 엄마가 아는 집으로 가자. 약속.”</p><p>엄마가 새끼손가락을 내밀었다.</p>
-<p>“꼭 우리 가족 다 같이! 약속!”</p><p>언니가 먼저 손가락을 걸었다. 나는 말없이 그 위에 내 손가락을 겹쳤다. 두 사람이 웃는 걸 보니 내 입가도 저절로 올라갔다.</p>
-<p>이 순간이 끝나지 않았으면 좋겠다. 엄마도, 언니도, 앞으로는 쭉 이렇게 웃을 수 있었으면.</p>
-<p>나는 엄마의 손을 조금 더 꼭 잡았다. 엄마의 손은 따뜻했고, 거칠었다. 굳은살이 박인 손바닥을 엄지로 가만히 쓸어 보았다. 이제는 이 손도 쉴 수 있겠구나, 생각하니 가슴 한쪽이 놓였다.</p>
-<p>하늘에는 별들이 총총했다.</p><p>“별들도 우리 새 출발을 응원해 주나 봐!”</p>
-<p>언니의 말에 엄마가 고개를 들었다.</p><p>“그러게~ 참 곱다.”</p>
-<p>우리는 서로의 손을 꼭 잡은 채 걸었다. 이제 우리 가족, 행복하게 살 수 있을 거……</p>
-<p class="quote">끼익—<br>쾅</p>
-<p>“……엄…마……”</p>
-<p>뜨거웠다. 몸에 힘이 들어가지 않았다. 무슨 일이 일어난 건지 알 수 없었다. 머리가 타는 듯이 뜨거웠다.</p>
-<p>어디선가 남자의 낮은 목소리가 들렸다.</p>
-<p>“아, 씨…… 뭐해! 빨리 가 빨리!!”</p>
-<p>쿵— 부웅—</p>
-<p>불빛이 점점 멀어져 갔다. 트럭이었다. 도망치고 있었다.</p>
-<p>길 위에 엄마와 언니가 쓰러져 있었다.</p>
-<p>“엄마…… 언니…… 일어나 봐……”</p>
-<p>불러도 대답이 없었다.</p>
-<p>신고해야 해…… 근데… 몸이……!</p>
-<p>손가락 하나 움직이지 않았다. 희미하게 보이던 시야마저 붉게 물들어 갔다.</p>
-<p>머리가 너무 뜨거워…… 무서워……</p>
-<p>하늘에는 별들이 여전히 총총했다. 그 사이로, 내 시야와 똑같이 붉게 물든 달만이 우리를 내려다보고 있었다.</p>
-<p>“엄…… 마……”</p>`},
-{title:"1화. 하루 후의 너에게",sub:"낯선 몸에서 시작된 첫 번째 편지",html:`<p>밝았다. 눈꺼풀 너머로 햇빛이 스며들었다.</p>
-<p>천천히 눈을 떴다. 낯선 천장이었다. 노랗게 얼룩진 벽지, 창가에 걸린 하늘색 커튼.</p>
-<p>‘……여긴 어디지.’</p>
-<p>일어나 앉으려는데 몸이 이상했다. 팔다리가 한 박자씩 늦게 따라왔다. 내 것인데 내 것이 아닌 것처럼.</p>
-<p>발을 바닥에 내딛자 발바닥이 욱신거렸다.</p><p>‘왜 아프지……’</p>
-<p>그때 머리 한쪽이 화끈하게 달아올랐다. 불에 덴 것처럼, 아주 잠깐.</p><p>‘……뭐지.’</p>
-<p>손으로 머리를 짚어 보았다. 아무 상처도 없었다. 뜨거움은 숨 한 번 쉬는 사이에 사라졌고, 이유 모를 불안만 남았다.</p>
-<p>방 한쪽에 작은 거울이 있었다. 다가가 들여다보았다. 거울 속에는 모르는 여자아이가 서 있었다. 풀리다 만 포니테일에 하늘색 머리끈, 눈 밑에 옅게 내려앉은 그늘. 귓불에서는 별 모양 귀걸이가 반짝였다.</p>
-<p>손을 뺨에 대 보았다. 거울 속 아이도 같은 손을 뺨에 댔다.</p>
-<p>“……누구야.”</p><p>목소리마저 낯설었다. 내 목소리가 아닌 것 같았다.</p>
-<p>나는 누구지. 떠올려 보려 했지만 머릿속에 남은 건 이름 하나뿐이었다.</p><p>“……하루.”</p>
-<p>소리 내어 불러 보았다. 그것만은 분명했다. 내 이름은 하루. 그 외에는 아무것도 없었다. 어디서 살았는지도, 누구와 함께 있었는지도.</p>
-<p>‘엄마……’</p><p>왜 그 단어가 떠올랐는지 모르겠다. 입 밖에 내자 가슴 한복판이 먹먹해졌다. 이유는 알 수 없었다.</p>
-<p>방 안을 천천히 둘러보았다. 벽에는 교복이 걸려 있었다. 책상 위에는 교과서와 필통, 그리고 남색 표지에 초승달이 그려진 노트가 놓여 있었다. 현관에는 신발이 한 켤레뿐이었다. 냉장고에는 노란 포스트잇이 붙어 있었다.</p>
-<p>〈일요일엔 늦잠!〉</p><p>창밖으로는 논이 펼쳐진 조용한 마을이 보였다. 일요일 아침이라 지나다니는 사람도 없었다.</p>
-<p>그때 멀리서 낮고 묵직한 엔진 소리가 들려왔다. 트럭이 마을 길을 지나가는 소리였다. 온몸이 얼어붙었다. 심장이 목구멍까지 뛰어올랐고, 창틀을 잡은 손가락 끝이 하얗게 질렸다.</p>
-<p>소리가 멀어지고 나서야 숨을 내쉴 수 있었다.</p><p>‘……왜 이러지. 그냥 차 소리였는데.’</p>
-<p>이유는 알 수 없었다. 내 안 어딘가가 먼저 기억하고 있는 것만 같았다.</p>
-<p>배가 고팠다. 몸이 먼저 알려 주었다. 냉장고를 열고 한참 서 있다가 우유를 꺼냈다. 한 모금 마시고 창가에 앉았다.</p>
-<p>발바닥의 통증. 낯선 얼굴과 낯선 목소리.</p><p>‘이건…… 내 몸이 아니야.’</p>
-<p>소리 내어 말하자 이상하게 모든 것이 맞아떨어졌다.</p><p>‘그럼 이 몸의 주인은?’</p>
-<p>순간 가슴이 철렁했다. 이 몸의 주인은 지금 어디에 있을까. 나는 영문도 모른 채 눈을 떴을 뿐인데, 이 사람은 얼마나 놀라고 있을까.</p>
-<p>왜 이런 일이 생긴 걸까. 꿈인 걸까. 아니면 내가…… 어떻게 된 걸까.</p>
-<p>떠올려 보려 했지만, 이름 말고는 아무것도 남아 있지 않았다. 이유를 짐작할 만한 단서는 어디에도 없었다.</p>
-<p>이유가 무엇이든, 지금 내가 이 사람의 몸 안에 있다는 건 변하지 않았다.</p>
-<p>‘폐를 끼치고 있는 거야……’</p>
-<p>혹시나 해서, 말을 걸어 보기로 했다. 이 몸의 주인에게.</p><p>“……저기….”</p>
-<p>목소리가 방 안에 가늘게 흩어졌다.</p><p>“제 말이 들리나요? 저기요?”</p>
-<p>대답은 없었다. 한참을 기다렸다. 시계 초침 소리와 창밖의 새소리뿐이었다. 거울 속 얼굴이 입술을 달싹일 뿐, 그 안에서는 아무도 대꾸하지 않았다.</p>
-<p>‘지금은…… 없는 걸까. 아니면, 들을 수가 없는 걸까.’</p>
-<p>어느 쪽이든 목소리로는 닿지 않았다. 말은 입 밖으로 나오는 순간 사라진다. 흔적도 남기지 않고.</p>
-<p>책상 위에서 휴대폰이 눈에 띄었다. 집어 들어 화면을 켜 보았다. 잠금 화면이 잠깐 내 얼굴을 훑더니, 찰칵, 하고 풀렸다. 이 얼굴이 열쇠였다.</p>
-<p>홈 화면에는 앱이 몇 개뿐이었다. 그중 〈일기〉라고 적힌 앱을 눌렀다. 이 몸의 주인이 누구인지, 조금이라도 알고 싶었다.</p>
-<p>가장 위에 어제 날짜의 글이 있었다.</p>
-<p>〈토요일. 달리기 5km. 발바닥 아픔ㅠ 오늘 루다 만났는데 머리 쓰다듬어 줬다ㅎㅎ 좋았다. 어젯밤에 기억이 끊겼다. 눈 떴더니 아침이었음. 나 요즘 왜 이러지? 일요일엔 아무것도 안 할 거야!〉</p>
-<p>‘기억이…… 끊겼다고?’</p><p>숨을 삼켰다. 주인도 이상함을 느끼고 있었다. 어쩌면, 어쩌면 나 때문인 걸까……?</p>
-<p>화면을 한참 내려다보았다. 여기에 내 글을 남길 수도 있었다. 하지만 화면에 찍힌 글자는 누가 쳐도 똑같다. 이 사람은 자기가 써 놓고 잊어버린 거라고 생각할지도 모른다.</p>
-<p>소리처럼 사라지지 않으면서, 내가 쓴 것이라고 분명히 알아볼 수 있는 것. 그런 게 있을까.</p>
-<p>책상 위의 노트가 눈에 들어왔다. 노트를 펼쳤다. 앞쪽 몇 장은 수업 필기로 빼곡했다. 둥글둥글한 글씨였다. 그 뒤로는 하얀 빈 종이뿐이었다.</p>
-<p>‘내 글씨가 이 둥근 글씨와 다르다면…… 알아볼 거야. 다른 사람이 쓴 글이라는 걸.’</p>
-<p>새 페이지를 펼쳤다. 펜을 쥔 손이 떨렸다.</p>
-<p class="quote">〈안녕하세요. 저는 하루라고 해요. 제가 왜 이 몸에 있는지는 저도 몰라요. 놀라게 해서, 그리고 마음대로 몸을 써서 정말 미안해요. 혹시 이 글을 읽는다면…… 답장해 줄 수 있나요?〉</p>
-<p>내가 쓴 글씨는 가늘고 작았다. 위에 적힌 둥근 글씨와는 전혀 달랐다. 마치 서로 다른 두 사람의 글씨처럼.</p>
-<p>그게 맞았다. 우리는 서로 다른 두 사람이었다.</p>
-<p>펜을 내려놓자 갑자기 졸음이 쏟아졌다.</p>
-<p>안 돼. 아직……</p>
-<p>눈꺼풀이 무거워졌다. 손끝에서 펜이 굴러떨어졌다. 창밖의 노을이 붉었다. 어쩐지 그 색이 낯설지 않았다.</p>
-<p>마지막으로 본 건 노트 위에 번진 내 글씨였다.</p>`}
-];
-let current=0, font=17;
-const home=document.getElementById('home'), reader=document.getElementById('reader');
-function openChapter(i){current=i;const c=chapters[i];document.getElementById('readerTitle').textContent=c.title;document.getElementById('readerSub').textContent=c.sub;document.getElementById('storyText').innerHTML=c.html;document.getElementById('pageIndicator').textContent=(i+1)+' / '+chapters.length;document.getElementById('prevBtn').disabled=i===0;document.getElementById('nextBtn').disabled=i===chapters.length-1;home.style.display='none';reader.classList.add('show');window.scrollTo(0,0)}
-function goHome(){reader.classList.remove('show');home.style.display='block';window.scrollTo(0,0)}
-document.querySelectorAll('.chapter').forEach(el=>el.addEventListener('click',()=>openChapter(Number(el.dataset.ch))));
-document.getElementById('startBtn').onclick=()=>openChapter(0);
-document.getElementById('backBtn').onclick=goHome;document.getElementById('homeBtn').onclick=goHome;
-document.getElementById('prevBtn').onclick=()=>{if(current>0)openChapter(current-1)};
-document.getElementById('nextBtn').onclick=()=>{if(current<chapters.length-1)openChapter(current+1)};
-document.getElementById('themeBtn').onclick=()=>document.body.classList.toggle('dark');
-document.getElementById('bigger').onclick=()=>{font=Math.min(24,font+1);document.getElementById('storyText').style.fontSize=font+'px'};
-document.getElementById('smaller').onclick=()=>{font=Math.max(13,font-1);document.getElementById('storyText').style.fontSize=font+'px'};
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* ▼ Supabase 설정: 프로젝트 URL과 anon(publishable) 키를 넣으세요 */
+const SB_URL='https://vaccsxrqpbaqrhabtlsc.supabase.co',SB_KEY='sb_publishable_OYiatHBSeupntoWi_s3sOg_GtrAQEpy';
+const ok=!SB_URL.startsWith('YOUR')&&typeof supabase!=='undefined',sb=ok?supabase.createClient(SB_URL,SB_KEY):null;
+const KEY='byeolbam_seojae_v2',SEED=JSON.parse($('#seed').textContent);
+let S={marks:[],prog:null,dark:true,font:17,name:''},CH=ok?[]:SEED.chapters,CM={},cur=null,ed=null,user=null,loaded=!ok;
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({marks:S.marks,prog:S.prog,dark:S.dark,font:S.font,name:S.name}))}catch(e){}};
+const chk=r=>{if(r.error){alert('실패: '+r.error.message);throw r.error}return r};
+const body=t=>t.split(/\n\s*\n/).filter(p=>p.trim()).map(p=>/^>\s/.test(p)?`<p class="quote">${esc(p.replace(/^>\s/,''))}</p>`:`<p>${esc(p)}</p>`).join('');
+const dt=t=>new Date(t).toLocaleDateString('ko-KR');
+const theme=()=>{document.body.classList.toggle('light',!S.dark);$('#themeBtn').textContent=S.dark?'☀':'☾'};
+const sm=()=>{const e=$('#story');return[e.getBoundingClientRect().top+scrollY,Math.max(1,e.offsetHeight-innerHeight*.6)]};
+async function loadCh(){const r=await sb.from('chapters').select('id,title,sub,body,pos,created_at').order('pos').order('created_at');if(!r.error)CH=r.data;loaded=true}
+async function loadCm(id){if(!ok){CM[id]=[];return}const r=await sb.from('comments').select('id,name,text,created_at').eq('chapter_id',id).order('created_at');CM[id]=r.data||[];const e=$('#cms');if(e&&cur===id)e.innerHTML=cmHtml(id)}
+const cmHtml=id=>{const m=CM[id];if(!m)return'<h3>댓글</h3><p class="note">불러오는 중…</p>';return`<h3>댓글 ${m.length}</h3>`+m.map(c=>`<div class="c"><b>${esc(c.name)}</b><small>${dt(c.created_at)}</small>${user?`<button class="x" data-act="dc" data-id="${c.id}">삭제</button>`:''}<p>${esc(c.text)}</p></div>`).join('')};
+
+function vHome(){const c=CH,pg=S.prog&&c.find(x=>x.id===S.prog.id);
+app.innerHTML=`<section class="hero"><img class="cover" src="a_detailed_anime_manga_illustration_cover_scene_a.png" alt="하루 끝에 너의 연서는 표지"><div><div class="eyebrow">Byeolbam Seojae · Original Web Novel</div><h1>하루 끝에<br>너의 연서는</h1><div class="sub">하루의 끝에 도착한, 너에게 보내는 편지.</div><p class="desc">가족을 잃은 소녀 하루. 낯선 몸에서 눈을 뜬 그녀는 자신이 누구인지조차 기억하지 못한다. 목소리로 닿지 않는다면, 글씨로 마음을 전하면 될까. 서로 다른 두 사람을 이어 주는 작은 노트에서 이야기가 시작된다.</p><div class="tags"><span class="tag">학원 오컬트</span><span class="tag">로맨스 판타지</span><span class="tag">청춘</span><span class="tag">이별과 구원</span></div><div class="acts">${pg?`<button class="primary" data-go="read/${pg.id}/r">이어 읽기 · ${esc(pg.title)} (${Math.round(S.prog.pos*100)}%)</button>`:''}${c.length?`<button class="${pg?'ghost':'primary'}" data-go="read/${c[0].id}">첫 화 읽기 →</button>`:''}</div><div class="meta"><span>전체 ${c.length}화 공개</span><span>책갈피 ${S.marks.filter(i=>c.some(x=>x.id===i)).length}개</span></div></div></section>
+<section class="section"><div class="sh"><h2>회차 목록</h2><small>위에서부터 차례로 읽어보세요</small></div><div class="list">${c.map(x=>`<div class="ch" data-go="read/${x.id}"><div><strong>${esc(x.title)}</strong><small>${esc(x.sub)}</small></div><span>${S.marks.includes(x.id)?'★ ':''}${S.prog&&S.prog.id===x.id?'읽던 중':'읽기 →'}</span></div>`).join('')||'<p class="empty">아직 등록된 회차가 없어요.</p>'}</div></section>`}
+
+function vRead(id,r){const c=CH,i=c.findIndex(x=>x.id===id);if(i<0)return vHome();const x=c[i];cur=id;
+const rp=r==='r'&&S.prog&&S.prog.id===id?S.prog.pos:null;
+app.innerHTML=`<article class="reader"><div class="rtop"><button class="ib" data-go="">← 목록</button><div><button class="ib" data-act="mark">${S.marks.includes(id)?'★ 책갈피 해제':'☆ 책갈피'}</button><button class="ib" data-act="fs" data-d="-1">가−</button><button class="ib" data-act="fs" data-d="1">가＋</button></div></div><h2>${esc(x.title)}</h2><div class="csub">${esc(x.sub)}</div><div class="story" id="story" style="font-size:${S.font}px">${body(x.body)}</div><div class="rbot"><button class="navb" data-go="read/${i?c[i-1].id:''}" ${i?'':'disabled'}>이전 화</button><span>${i+1} / ${c.length}</span><button class="navb" data-go="read/${i<c.length-1?c[i+1].id:''}" ${i<c.length-1?'':'disabled'}>다음 화</button></div></article>
+<section class="cm"><div class="cform"><input id="cn" maxlength="20" placeholder="이름 (비워두면 익명)" value="${esc(S.name)}"><textarea id="ct" maxlength="500" placeholder="이 회차에 대한 생각을 남겨 주세요"></textarea><button class="primary" data-act="cmt">댓글 등록</button></div><div id="cms">${cmHtml(id)}</div></section>`;
+loadCm(id);
+if(rp!=null)(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{const[t,s]=sm();scrollTo(0,t+rp*s)});
+else{S.prog={id,pos:0};save();scrollTo(0,0)}}
+
+function vMark(){const c=CH.filter(x=>S.marks.includes(x.id));
+app.innerHTML=`<section class="section"><div class="sh"><h2>★ 책갈피</h2><small>${c.length}개 저장됨</small></div><div class="list">${c.map(x=>`<div class="ch" data-go="read/${x.id}"><div><strong>${esc(x.title)}</strong><small>${esc(x.sub)}</small></div><button class="mini" style="background:none" data-act="um" data-id="${x.id}">해제</button></div>`).join('')||'<p class="empty">저장한 책갈피가 없어요. 읽는 중에 ☆ 버튼을 눌러 보세요.</p>'}</div></section>`}
+
+function vAuthor(){
+if(!ok){app.innerHTML=`<section class="box gate"><h2>작가 전용</h2><p class="note">아직 Supabase가 연결되지 않았어요. index.html 위쪽의 SB_URL과 SB_KEY를 채워 주세요.</p></section>`;return}
+if(!user){app.innerHTML=`<section class="box gate"><h2>작가 전용</h2><input id="em" type="email" placeholder="이메일" autocomplete="username"><input id="pw" type="password" placeholder="비밀번호" autocomplete="current-password"><button class="primary" data-act="login">로그인</button><p class="err" id="err"></p></section>`;return}
+const c=CH,e=ed==='new'?{title:'',sub:'',body:''}:c.find(x=>x.id===ed);
+app.innerHTML=`<section class="box"><div class="sh"><h2>회차 관리</h2><button class="primary" data-act="new">＋ 새 회차</button></div>${e?`<div class="ed" id="edbox"><input id="et" placeholder="제목 (예: 2화. 답장)" value="${esc(e.title)}"><input id="es" placeholder="부제" value="${esc(e.sub)}"><textarea id="eb" rows="16" placeholder="본문을 입력하세요">${esc(e.body)}</textarea><small>빈 줄 = 문단 나누기 · 문단 맨 앞에 &quot;&gt; &quot; = 강조 문장(편지·효과음)</small><div class="acts"><button class="primary" data-act="sv">저장</button><button class="ghost" data-act="cx">취소</button></div></div>`:''}<div class="list">${c.map((x,i)=>`<div class="ch"><div><strong>${esc(x.title)}</strong><small>${esc(x.sub)}</small></div><div class="mini"><button data-act="up" data-i="${i}">↑</button><button data-act="dn" data-i="${i}">↓</button><button data-act="edit" data-id="${x.id}">수정</button><button data-act="del" data-id="${x.id}">삭제</button></div></div>`).join('')||'<p class="empty">등록된 회차가 없어요.</p>'}</div></section>
+<section class="box"><h3>관리</h3><p class="note">저장하면 독자 화면에 바로 반영돼요. 로그인한 상태에서는 댓글 삭제도 할 수 있어요.</p><div class="acts">${c.length?'':'<button class="primary" data-act="seed">초기 회차(프롤로그·1화) 올리기</button>'}<button class="ghost" data-act="lock">로그아웃</button></div></section>`;
+if(e)$('#edbox').scrollIntoView({block:'center'})}
+
+const ACT={
+mark(el){const k=S.marks.indexOf(cur);k<0?S.marks.push(cur):S.marks.splice(k,1);save();el.textContent=k<0?'★ 책갈피 해제':'☆ 책갈피'},
+um(el){S.marks=S.marks.filter(i=>i!==el.dataset.id);save();vMark()},
+fs(el){S.font=Math.min(26,Math.max(13,S.font+Number(el.dataset.d)));$('#story').style.fontSize=S.font+'px';save()},
+async cmt(){if(!ok)return alert('아직 서버가 연결되지 않았어요.');const n=$('#cn').value.trim()||'익명',t=$('#ct').value.trim();if(!t)return;chk(await sb.from('comments').insert({chapter_id:cur,name:n,text:t}));if(n!=='익명')S.name=n;save();$('#ct').value='';loadCm(cur)},
+async dc(el){if(!confirm('이 댓글을 삭제할까요?'))return;chk(await sb.from('comments').delete().eq('id',el.dataset.id));loadCm(cur)},
+async login(){const r=await sb.auth.signInWithPassword({email:$('#em').value.trim(),password:$('#pw').value});if(r.error){$('#err').textContent='로그인 실패: '+r.error.message;return}user=r.data.user;vAuthor()},
+async lock(){await sb.auth.signOut();user=null;ed=null;vAuthor()},
+new(){ed='new';vAuthor()},edit(el){ed=el.dataset.id;vAuthor()},cx(){ed=null;vAuthor()},
+async sv(){const t=$('#et').value.trim(),b=$('#eb').value;if(!t||!b.trim())return alert('제목과 본문을 입력해 주세요.');const o={title:t,sub:$('#es').value.trim(),body:b};
+chk(await(ed==='new'?sb.from('chapters').insert({...o,pos:CH.reduce((m,x)=>Math.max(m,x.pos),0)+1}):sb.from('chapters').update(o).eq('id',ed)));ed=null;await loadCh();vAuthor()},
+async del(el){if(!confirm('이 회차와 댓글을 모두 삭제할까요? 되돌릴 수 없어요.'))return;chk(await sb.from('chapters').delete().eq('id',el.dataset.id));await loadCh();vAuthor()},
+up(el){mv(Number(el.dataset.i),-1)},dn(el){mv(Number(el.dataset.i),1)},
+async seed(){chk(await sb.from('chapters').insert(SEED.chapters.map((c,k)=>({title:c.title,sub:c.sub,body:c.body,pos:k+1}))));await loadCh();vAuthor()}};
+async function mv(i,d){const c=[...CH],j=i+d;if(j<0||j>=c.length)return;[c[i],c[j]]=[c[j],c[i]];for(const r of await Promise.all(c.map((x,k)=>sb.from('chapters').update({pos:k+1}).eq('id',x.id))))chk(r);await loadCh();vAuthor()}
+
+document.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(a){ACT[a.dataset.act](a);return}const g=e.target.closest('[data-go]');if(g&&!g.disabled)location.hash=g.dataset.go?'/'+g.dataset.go:'/'});
+$('#themeBtn').onclick=()=>{S.dark=!S.dark;save();theme()};
+let tk=0;addEventListener('scroll',()=>{if(!cur||tk)return;tk=1;setTimeout(()=>{tk=0;if(!cur||!$('#story'))return;const[t,s]=sm();S.prog={id:cur,pos:Math.min(1,Math.max(0,(scrollY-t)/s))};save()},400)},{passive:true});
+function route(keep){if(ok&&!loaded){app.innerHTML='<p class="empty">별빛을 불러오는 중…</p>';return}const[,p,id,r]=location.hash.split('/');cur=null;({read:()=>vRead(id,r),mark:vMark,author:vAuthor}[p]||vHome)();if(p!=='read'&&!keep)scrollTo(0,0)}
+const refresh=()=>{const p=location.hash.split('/')[1];if(p==='read'||(p==='author'&&ed))return;const y=scrollY;route(1);scrollTo(0,y)};
+addEventListener('hashchange',()=>route());theme();route();
+if(ok)(async()=>{try{const g=await sb.auth.getSession();user=g.data.session?g.data.session.user:null;sb.auth.onAuthStateChange((_,s)=>{user=s?s.user:null});await loadCh()}catch(e){}loaded=true;route();
+sb.channel('live').on('postgres_changes',{event:'*',schema:'public',table:'chapters'},()=>loadCh().then(refresh)).on('postgres_changes',{event:'*',schema:'public',table:'comments'},()=>{if(cur)loadCm(cur)}).subscribe()})();
 </script>
-</body></html>
+</body>
+</html>
